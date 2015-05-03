@@ -1,8 +1,11 @@
 Welcome to the RPG wiki! Please make sure you're on the IRC at all times when coding. [Here is the page.](http://webchat.freenode.net/). Make sure you are connecting to #gabenislove. 
 
 anish = danishanish
+
 sid = sidmani
+
 nilay = 
+
 sukrit = 
 
 So, there's a whole bunch of crap that has to be done before 1.0 - so here's a basic rundown on the largest blocks:
