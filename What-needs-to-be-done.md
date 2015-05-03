@@ -1,4 +1,4 @@
-Welcome to the RPG wiki! Please make sure you're on the IRC at all times when coding. [Here is the page.](http://webchat.freenode.net/). Make sure you are connecting to #gabenislove. 
+Welcome to the RPG wiki! Please make sure you're on the IRC at all times when coding. [Here is the page.](http://webchat.freenode.net/) Make sure you are connecting to #gabenislove. 
 
 anish = danishanish
 
