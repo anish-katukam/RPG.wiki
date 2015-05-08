@@ -10,7 +10,7 @@ sukrit =
 
 So, there's a whole bunch of crap that has to be done before 1.0 - so here's a basic rundown on the largest blocks:
 
-* Graphics. Obviously, we need a whole lot of sprites, both for characters and items, levels, and cutscenes. Most of these can be easily made with an hour or two with gimp - use gimp, not pshop - it's free. Make sure you layer properly and use proper transparency setups. The color palette you should be using is *Bears* - due to it's earthy and dark green colors. 
+* Graphics. I'll explain this in class.
 
 * The Menu. Obviously, the menu will require graphics, but this shouldn't be hard - simple b&w standin is fine until we get a legit game up, at which point we can expand as fit. There should be two tabs for the menu - Options, and Loadout, as well as a save option that lets you save the current status of the game. Options is really frivolous but is a standin for future development, like res scaling/graphics quality/sound, and other stuff. Loadout allows you to change your current gear while looking at a live representation of your character. Google a TF2 loadout screen for an example. We can add a list of stats to the right.
 
