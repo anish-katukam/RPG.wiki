@@ -1,8 +1,6 @@
-Graphics class - Handles animated backgrounds and splashes
+Graphics class - Handles animated backgrounds and splashes, as well as text to screen.
 
 Sound class - Handles sound effects, ambient music
-
-Text class - Handles text to screen, as well as user text input if any
 
 Animation class - handles spritesheets and their animation. TRANSPARENCY IS IMPORTANT.
 
